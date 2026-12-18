@@ -83,7 +83,7 @@ export default function LegacyStats({ data }) {
 
        <dl
   data-testid="legacy-stat-list"
-  className="m-0 mt-12 grid w-full max-w-[1280px] grid-cols-2 gap-y-10 lg:mt-20 lg:grid-cols-4 lg:gap-y-0"
+  className="@container m-0 mt-12 grid w-full max-w-[1280px] grid-cols-2 gap-y-10 lg:mt-20 lg:grid-cols-4 lg:gap-y-0"
 >
   {stats.map((s, i) => {
     const final = `${s.prefix ?? ""}${fmt(s.value)}${s.suffix ?? ""}`;
@@ -96,7 +96,7 @@ export default function LegacyStats({ data }) {
         data-testid="legacy-stat"
         className={`flex min-w-0 flex-col items-center border-[#1c1a17]/15 px-2 lg:px-4 ${divider}`}
       >
-        <dd className="relative m-0 whitespace-nowrap font-serif text-[24px] font-light leading-none sm:text-[34px] lg:text-[clamp(34px,3.4vw,52px)]">
+       <dd className="relative m-0 whitespace-nowrap font-serif text-[min(5.5cqw,40px)] lg:text-[2.9cqw] font-light leading-none">
           {/* ghost: final width reserve karta hai, layout kabhi hilta nahi */}
           <span className="invisible" aria-hidden="true">{final}</span>
           <span className="absolute inset-0 tabular-nums" aria-hidden="true">{live}</span>
