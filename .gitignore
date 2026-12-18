@@ -39,6 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-public.zip
 
-public.zip
+# archives / build snapshots (too large or not meant for the repo)
+*.zip
