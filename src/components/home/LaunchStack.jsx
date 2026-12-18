@@ -23,39 +23,101 @@ export default function LaunchStack({ data }) {
 
   return (
     <>
-      {/* Intro */}
-      <StageSection aria-label={title} className="h-svh">
-        <div className="absolute inset-0 grid place-items-center px-6 text-center">
-          <div className="max-w-[820px]">
-            <p className="m-0 font-nav text-[11px] font-semibold uppercase tracking-[0.3em] text-white/70">
-              {kicker}
-            </p>
+     {/* Intro */}
+<StageSection
+  aria-label={title}
+  className="grid min-h-svh place-items-center bg-[radial-gradient(ellipse_65%_55%_at_50%_50%,#15120e,#090807_55%,#000)]"
+>
+  <div className="w-full px-6 pb-[70px] pt-[88px] text-center lg:pb-[calc(88px+10svh)]">
+    <div className="mx-auto max-w-[94vw]">
 
-            <h2 className="mb-0 mt-5 font-serif text-[28px] font-light leading-[1.1] sm:text-[48px]">
-              {title}
-            </h2>
+      {/* Section Label */}
+      <p
+        className="
+          m-0
+          font-nav
+          text-[11px]
+          font-bold
+          uppercase
+          leading-[16px]
+          tracking-[0.24em]
+          text-[#aaa8a5]
+        "
+      >
+        {kicker}
+      </p>
 
-            <p className="mx-auto mb-0 mt-6 max-w-[560px] text-[14px] leading-[1.7] text-white/75">
-              {lede}
-            </p>
+      {/* Main Heading */}
+      <h2
+        className="
+          mb-0
+          mt-[22px]
+          text-balance
+          font-serif
+          text-[clamp(28px,3.4vw,58px)]
+          font-medium
+          leading-[1.14]
+          text-[#f5f4ef]
+        "
+      >
+        {title}
+      </h2>
 
-            {cueTarget && (
-              <a
-                href={`#${cueTarget}`}
-                className="mt-8 inline-flex flex-col items-center gap-4 font-nav text-[11px] font-semibold uppercase tracking-[0.28em] text-white/40 transition-colors hover:text-white"
-              >
-                {cue}
-                <span
-                  aria-hidden="true"
-                  className="relative block h-10 w-px overflow-hidden bg-white/10"
-                >
-                  <span className="launch-cue-line absolute inset-0 bg-white/15" />
-                </span>
-              </a>
-            )}
-          </div>
-        </div>
-      </StageSection>
+      {/* Description */}
+<p
+  className="
+    mx-auto
+    mb-0
+    mt-[1.5rem]
+    w-[min(40rem,92%)]
+    font-sans
+    text-[clamp(14.5px,1.15vw,16.5px)]
+    font-normal
+    leading-[1.62]
+    tracking-[0.004em]
+    text-[#faf9f6]
+  "
+>
+  {lede}
+</p>
+
+      {/* Scroll To Explore */}
+      {cueTarget && (
+        <a
+          href={`#${cueTarget}`}
+          className="
+            mt-8
+            inline-flex
+            flex-col
+            items-center
+            gap-3
+            align-top
+            font-nav
+            text-[11px]
+            font-semibold
+            uppercase
+            leading-[16px]
+            tracking-[0.18em]
+            text-[#85837f]
+            transition-colors
+            hover:text-white
+            focus-visible:text-white
+          "
+        >
+          {cue}
+
+          <span
+            aria-hidden="true"
+            className="relative block h-[33px] w-px overflow-hidden bg-white/10"
+          >
+            <span className="launch-cue-line absolute inset-0 bg-white/15" />
+          </span>
+        </a>
+      )}
+
+    </div>
+  </div>
+</StageSection>
 
       {/* Launch panels */}
       {items.map((project, index) => (
